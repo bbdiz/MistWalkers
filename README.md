@@ -1,13 +1,15 @@
-[![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.exe)
+[![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.exe)
+# [⬇ Download Mist Walkers for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-1. Click the download above and open **MistWalkers.exe**. If the browser hesitates, choose **Keep**.
-2. Windows may say **"Windows protected your PC"**, because this small game has no paid certificate. Click **More info**, then **Run anyway**. It only asks once.
-3. The game downloads itself (about 490 MB) and starts.
+1. Click the download above (about 500 MB).
+2. Right-click **MistWalkers.zip** and choose **Extract All**. Any folder will do except "Program Files", where the game cannot save. It does not start from inside the zip.
+3. Open the folder **Mist Walkers** and start **Umbral.exe**.
 
-If Windows removes the launcher as a virus, **leave your protection on** and tell whoever sent you this link. It is a false alarm we have to get corrected.
+Windows may say **"Windows protected your PC"**, because this small game has no paid certificate. Click **More info**, then **Run anyway**.
 
-From then on, use the **Mist Walkers** shortcut on your desktop. It fetches the newest version before every start.
+If Windows reports a virus instead, **leave your protection on**, do not start the game, and tell whoever sent you this link the exact name it shows.
 
-**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in.
+**A new version:** download the zip again and extract it to the same place, replacing the old files. Your progress stays.
+
+**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version.
