@@ -1,6 +1,6 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3.1 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.2 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
 1. Click the download above (about 580 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -13,6 +13,15 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ![The Reaper in the Duskwood](duskwood.png)
 
 ![The Assassin in the Drowned Bells](bells.png)
+
+## New in 0.3.2
+
+- **Recall:** press **B** anywhere in a land and the mist takes you home. Press it again at home, or use the portal, and you are back where you left, with everything as it was. It replaces the lanterns. (Not in the middle of a boss fight, and not in the endless mode.)
+- **New maps:** the big map on **Tab** and the minimap show dark, clear ground inside pale mist, with new icons for everything worth finding.
+- **A menu while you play:** press **Esc** to change the settings, go to the main menu or quit.
+- **Relics, shop, talents and portal** now wear the living mist of the main menu.
+- **The Poacher** starts a little gentler, and her bola pulls with mist instead of rings.
+- **Three mists** wind through the opening: red, purple and green.
 
 ## New in 0.3.1
 
@@ -32,4 +41,4 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 **You had an older version?** Extract this one into a new folder. Your hero comes along by itself.
 
-**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version, so download this one again if you had 0.3.
+**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version, so download this one again if you had 0.3 or 0.3.1.
