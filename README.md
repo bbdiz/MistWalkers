@@ -1,6 +1,6 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.1 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
 1. Click the download above (about 580 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -14,6 +14,14 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 ![The Assassin in the Drowned Bells](bells.png)
 
+## New in 0.3.1
+
+- **A third Mist Walker, the Poacher:** a huntress with a crossbow and green mist. She shoots four bolts at a time, ties a whole pack together with her bola, and blows it apart with every string at once.
+- **Her wings, Open Season:** while they are out, a tumble loads whatever you use next: one giant bolt, seven of them, or a tornado.
+- **New sounds** for every hero's ultimate, and hits that sound richer.
+- **The relic page tells you what is better.** Press **B** to wear the best, and **R** twice to salvage the weaker ones.
+- **You can sprint again** the moment you stop shooting.
+
 ## New in 0.3
 
 - **A second land, the Drowned Bells:** a sunken town in pale stone and green water, with creatures and a boss of its own, Mother Toll. The portal takes you there once the Hollow Warden is dead.
@@ -22,6 +30,6 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 - **You can see when you are hit,** and from which side.
 - **A tidier portal menu:** each land opens to show the lanterns you have lit.
 
-**You had 0.2?** Extract 0.3 into a new folder. Your hero comes along by itself.
+**You had an older version?** Extract this one into a new folder. Your hero comes along by itself.
 
-**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version.
+**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version, so download this one again if you had 0.3.
