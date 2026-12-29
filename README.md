@@ -1,8 +1,8 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3.3 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.7 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-1. Click the download above (about 580 MB).
+1. Click the download above (about 680 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
 3. Open the folder **Mist Walkers** and start **Umbral.exe**.
 
@@ -10,9 +10,24 @@ Windows may say **"Windows protected your PC"**, because this small game has no 
 
 If Windows reports a virus instead, **leave your protection on**, do not start the game, and tell whoever sent you this link the exact name it shows.
 
+![The Stormcaller in the Drowned Bells](stormcaller.png)
+
+![The Reaper in the Long Fallow](fallow.png)
+
 ![The Reaper in the Duskwood](duskwood.png)
 
 ![The Assassin in the Drowned Bells](bells.png)
+
+## New in 0.3.7
+
+- **A fourth Mist Walker, the Stormcaller:** he throws a spear of living lightning, and two storm hounds hunt beside him and join in his skills. His great spear splits into five, and his storm rains on a whole pack.
+- **A third land, the Long Fallow:** dark fields, straw and crows, with creatures, music and a boss of its own, the Winnower. The portal takes you there once Mother Toll is dead.
+- **Gifts out in the lands:** win a hot zone and choose one gift of three for the rest of the trip.
+- **Every great root, bell and effigy you bring down** makes the land more dangerous, and more rewarding.
+- **They stand somewhere else on every new trip,** still from easy to hard.
+- **A calmer map:** no names in the way, and the next thing to do glows brightest.
+- **Marrow, who keeps the shop, has a voice.**
+- **Many small fixes** for two players and for hints that said the wrong thing.
 
 ## New in 0.3.3
 
