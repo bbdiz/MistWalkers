@@ -1,6 +1,6 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3.2 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.3 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
 1. Click the download above (about 580 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -13,6 +13,16 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ![The Reaper in the Duskwood](duskwood.png)
 
 ![The Assassin in the Drowned Bells](bells.png)
+
+## New in 0.3.3
+
+- **Sprint whenever you like,** also in the middle of a fight.
+- **You level twice as fast** in the lands, and only relics worth a look drop.
+- **Arrows on the minimap** point to where you should head next, and your own light is smaller, with a wisp of mist behind it.
+- **The Duskwood's three great roots** are spread from easy to hard, so that you are ready for the boss after the third. A boss is never weaker than you.
+- **Blessings say what they do.**
+- **An inventory button** in the corner of the screen. The key is **I**.
+- **Smoother:** the game computes each picture faster than 0.3.2 did.
 
 ## New in 0.3.2
 
@@ -41,4 +51,4 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 **You had an older version?** Extract this one into a new folder. Your hero comes along by itself.
 
-**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version, so download this one again if you had 0.3 or 0.3.1.
+**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version, so download this one again if you had an older one.
