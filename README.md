@@ -1,6 +1,6 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3.7 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.8 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
 1. Click the download above (about 680 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -17,6 +17,15 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ![The Reaper in the Duskwood](duskwood.png)
 
 ![The Assassin in the Drowned Bells](bells.png)
+
+## New in 0.3.8
+
+- **The Stormcaller is all mist now:** thicker mist on every skill and on his wings, and his storm bursts into rolling clouds where it lands.
+- **His left click is a real chain:** it leaps from foe to foe, up to four of them, and farther than before.
+- **A light at the edge of the screen** shows where the next objective is, and on both maps a thread of small lights shows the way there.
+- **Objectives stand more evenly apart,** and the big map on **Tab** is clearer.
+- **You can run through the wheat** in the Long Fallow.
+- **Fixed:** bosses froze under the Stormcaller's left click, and in the endless mode the portal down could be missing.
 
 ## New in 0.3.7
 
