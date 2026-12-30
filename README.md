@@ -1,6 +1,6 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3.8 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.9 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
 1. Click the download above (about 680 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -17,6 +17,16 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ![The Reaper in the Duskwood](duskwood.png)
 
 ![The Assassin in the Drowned Bells](bells.png)
+
+## New in 0.3.9
+
+- **New damage numbers** in the letters of the title: white for what you deal, bigger for a critical hit, red for what you take.
+- **Your own mist comes first:** relics and gifts no longer throw gold, straw or wood over your hero's colours.
+- **The Stormcaller throws from his spear,** and the Poacher's wings carry more mist.
+- **A mouse pointer of its own** for every Mist Walker, and new wing icons.
+- **Endless mode:** two objectives on each depth, three further down, and a boss on every third, tougher than before.
+- **Relics:** hold **X** to salvage, **Z** takes it back, and **B** puts on the best you have.
+- **Point at your gifts** at the top left to read what they do.
 
 ## New in 0.3.8
 
