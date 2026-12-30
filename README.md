@@ -1,6 +1,6 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3.10 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.11 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
 1. Click the download above (about 760 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -19,6 +19,13 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ![The Assassin in the Drowned Bells](bells.png)
 
 **Updating?** Your levels, talents and relics stay. They are kept on your PC, outside the game folder, so just download, extract and play. To play together, both of you need the same version.
+
+## New in 0.3.11
+
+- **A home for every Mist Walker:** the Assassin begins in the Duskwood, the Stormcaller in the Drowned Bells, the Reaper in the Long Fallow and the Poacher in a land of her own.
+- **A new land, the King's Chase:** the Poacher's home, with its own creatures and its own boss, the Master of the Hunt.
+- **Beat a boss and the next land opens,** a different one each time. Every Mist Walker opens their own; what you already had open stays open.
+- **Creatures begin at your level** in every land and grow stronger on the way to the boss. The next land starts from the level you have reached.
 
 ## New in 0.3.10
 
