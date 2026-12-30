@@ -1,8 +1,8 @@
 [![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-# [⬇ Download Mist Walkers 0.3.9 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers 0.3.10 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
 
-1. Click the download above (about 680 MB).
+1. Click the download above (about 760 MB).
 2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
 3. Open the folder **Mist Walkers** and start **Umbral.exe**.
 
@@ -17,6 +17,20 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ![The Reaper in the Duskwood](duskwood.png)
 
 ![The Assassin in the Drowned Bells](bells.png)
+
+**Updating?** Your levels, talents and relics stay. They are kept on your PC, outside the game folder, so just download, extract and play. To play together, both of you need the same version.
+
+## New in 0.3.10
+
+- **An easier start:** smaller packs and softer blows on the first levels, and the game tells you when you have found something better to wear.
+- **Open your relics in a fight** with **I**. When you play alone, the game waits for you.
+- **Bosses come after you** if you only wait at a distance, and the Winnower's walls reach from edge to edge.
+- **Every land keeps up with your level,** and the endless mode can be played from level 1.
+- **Healing on kills is lower:** 1 or 2 instead of 3 or 6.
+- **The Poacher shoots one strong bolt a shot;** Split Shaft adds more.
+- **The Stormcaller carries a spear in each hand.**
+- **The weather changes from trip to trip:** clear, rain or a storm.
+- **Smaller damage numbers,** mist on the mouse pointer and a setting for its size. Holding **X** to salvage works every time.
 
 ## New in 0.3.9
 
