@@ -1,14 +1,13 @@
-[![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+[![Mist Walkers](title.png)](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.exe)
 
-# [⬇ Download Mist Walkers 0.3.11 for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip)
+# [⬇ Download Mist Walkers for Windows](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.exe)
 
-1. Click the download above (about 760 MB).
-2. Right-click **MistWalkers.zip** and choose **Extract All**. It does not start from inside the zip.
-3. Open the folder **Mist Walkers** and start **Umbral.exe**.
+1. Click the download above and open **MistWalkers.exe**. The first time it fetches the game (about 870 MB).
+2. From then on, start **Mist Walkers** from your desktop. It looks for a new version by itself, fetches only what changed, and starts the game.
 
 Windows may say **"Windows protected your PC"**, because this small game has no paid certificate. Click **More info**, then **Run anyway**.
 
-If Windows reports a virus instead, **leave your protection on**, do not start the game, and tell whoever sent you this link the exact name it shows.
+If Windows reports a virus instead, **leave your protection on**, do not open the file, and tell whoever sent you this link the exact name it shows. You can play without the launcher: download [the plain zip](https://github.com/bbdiz/MistWalkers/releases/latest/download/MistWalkers.zip), choose **Extract All**, and start **Umbral.exe**. The zip does not update itself.
 
 ![The Stormcaller in the Drowned Bells](stormcaller.png)
 
@@ -18,7 +17,33 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 ![The Assassin in the Drowned Bells](bells.png)
 
-**Updating?** Your levels, talents and relics stay. They are kept on your PC, outside the game folder, so just download, extract and play. To play together, both of you need the same version.
+**Had the zip before?** Your levels, talents and relics come along. They are kept on your PC, outside the game folder. To play together, both of you need the same version.
+
+## New in 0.3.16
+
+- **A fifth land, the First Dark:** the Firstborn's home, broken islands under the stars. Free its four colours, then face the one who waits in the Empty Place. The hardest boss so far.
+- **The Firstborn has to be woken:** clear four different lands with any Mist Walkers. Whoever already plays him keeps him.
+- **Something else wakes** in whoever goes deep enough.
+- **Fewer shooters, more fighters** in every pack.
+- **Bosses:** harder to wear down when you are far ahead, gentler while you are new, and Mother Toll strikes those who stand under her.
+- **Stronger:** the Poacher, the Reaper and the Firstborn.
+- **Relics:** **L** on the relic page also salvages legendary ones that are worse than what you wear.
+- **Fixed:** after changing to another Mist Walker, the last one's skin could stay on.
+
+## New in 0.3.14
+
+- **Bosses are a real fight at any level:** from level 18 on, creatures and above all bosses keep up with your gear and talents. The first levels are as they were.
+- **Bosses with tricks:** from level 20 they let slow orbs of mist fly in patterns while they fight: turning arms, rings with a moving gap, crossing waves and fans. There is always a way through on foot.
+- **The King's Chase sounds new:** another tune for calm, fight and boss, and the Drowned Bells have a lead-in of their own to Mother Toll.
+- **Fixed:** the music of a land and of its boss played over each other; orbs thrown by the Hollow Warden and the moths never grew stronger with their level; places in the King's Chase that looked open but were not.
+
+## New in 0.3.13
+
+- **A fifth Mist Walker, the Firstborn:** the first of them all, from before the mist had colours. He throws giant hands of mist, rolls a red wave over them, tears purple rifts into the air and stomps until the ground bursts green. Every skill carries the colour of one of the other four.
+- **The last colour counts:** after a red skill his palms hit harder, after purple wider, after green they fly through everyone, after blue they leap on to others.
+- **His colours mix:** send a Breaker or a Stomp through a Rift, or slam down whoever your Stomp has thrown up. Once red, purple and green all burn on him, his next left click is **Four as One**, a giant clap of every colour.
+- **All Colours,** his ultimate, opens wings of all four mists at once.
+- **Fixed:** the Stormcaller's talent Last Light did not finish off weakened creatures.
 
 ## New in 0.3.11
 
@@ -104,6 +129,4 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 - **You can see when you are hit,** and from which side.
 - **A tidier portal menu:** each land opens to show the lanterns you have lit.
 
-**You had an older version?** Extract this one into a new folder. Your hero comes along by itself.
-
-**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version, so download this one again if you had an older one.
+**Playing together:** choose **Co-op** in the menu. One of you opens a game and reads out the code of six signs, the other types it in. You both need the same version.
