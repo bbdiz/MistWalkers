@@ -19,6 +19,21 @@ If Windows reports a virus instead, **leave your protection on**, do not open th
 
 **Had the zip before?** Your levels, talents and relics come along. They are kept on your PC, outside the game folder. To play together, both of you need the same version.
 
+## New in 0.3.19
+
+- **The Hayward:** the Long Fallow has a giant of its own, a hayrick that got up on four crooked poles. Once it sits down, it lies open.
+- **The Hollow Warden** has a new attack: arms of roots that turn around him. Walk along in the gaps.
+- **Choices among the talents:** every Mist Walker has four places with "this or that", and changing costs nothing.
+- **Blue relics can do something of their own:** fifteen small effects to find.
+- **Special creatures from level 8 on,** each with a trick of its own: they burst, hound you, draw you in, toll or cross the ground.
+- **A short task in every land** after a great root, bell or heart has fallen, for a relic. The endless mode uses them all, and one of its own: let nothing touch you.
+- **Bosses fall faster when you are strong.** The endless mode is as hard as before.
+- **Boss orbs glow through the mist,** in a colour that stands out from it.
+- **A lighter camp and Duskwood,** and grain that lies down under most attack marks.
+- **The game asks again** before you do something that cannot be undone.
+- **Play with a controller, change any key,** and a setting for colour-blind players. The controller is new and has not been tried on many pads yet.
+- **Clearer texts:** gifts, talents and relics name the skill and the key they belong to.
+
 ## New in 0.3.17
 
 - **The launcher in the colours of all the mists:** a stream of red, purple, blue and green. It brings itself up to date.
