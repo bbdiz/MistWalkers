@@ -19,6 +19,11 @@ If Windows reports a virus instead, **leave your protection on**, do not open th
 
 **Had the zip before?** Your levels, talents and relics come along. They are kept on your PC, outside the game folder. To play together, both of you need the same version.
 
+## New in 0.3.17
+
+- **The launcher in the colours of all the mists:** a stream of red, purple, blue and green. It brings itself up to date.
+- **Smaller damage numbers,** by a fifth.
+
 ## New in 0.3.16
 
 - **A fifth land, the First Dark:** the Firstborn's home, broken islands under the stars. Free its four colours, then face the one who waits in the Empty Place. The hardest boss so far.
