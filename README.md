@@ -19,6 +19,16 @@ If Windows reports a virus instead, **leave your protection on**, do not open th
 
 **Had the zip before?** Your levels, talents and relics come along. They are kept on your PC, outside the game folder. To play together, both of you need the same version.
 
+## New in 0.3.20
+
+- **Playing together:** whoever falls out in the lands now needs the other one's help, or a won fight. Both of you are told where the other one is heading and when somebody is down, and both get the relics left lying on the way deeper. The Stormcaller's hounds run in the same place on both screens.
+- **Fewer relics, better ones:** only what is clearly better than yours still drops, and what you replace turns into Dusk.
+- **Gentler first boss fights** in every land until you have won one, and fuller packs in the first levels.
+- **Twelve more choices among the talents,** two for every Mist Walker, and a clear word at level 10 when talents open.
+- **Easier to follow:** the heroes stand out in a crowd, grain bends under packs and attack marks, fewer names and numbers in big fights, and your life bar looks empty when it is.
+- **Coming home** tells you what you have won and which land has opened. Closing the game no longer loses what lies on the ground.
+- **The endless night** tells each depth and its rule at once.
+
 ## New in 0.3.19
 
 - **The Hayward:** the Long Fallow has a giant of its own, a hayrick that got up on four crooked poles. Once it sits down, it lies open.
